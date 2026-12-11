@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Helix Ecosystem Gateway — Kallol Chakrabarti</title>
+  <meta name="description" content="Open-access gateway by unaffiliated researcher Kallol Chakrabarti uniting 276+ DOI works, original governance and AI concepts, and a ~550-site research ecosystem for funders, NGOs, government bodies, and media." />
+  <style>
+    :root {
+      --bg-main: #0b0f17;
+      --bg-card: #121826;
+      --bg-elevated: #182133;
+      --text-primary: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent-gold: #f5b942;
+      --accent-blue: #38bdf8;
+      --border-subtle: rgba(148, 163, 184, 0.18);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-main);
+      color: var(--text-primary);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent-blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      border-bottom: 1px solid var(--border-subtle);
+      background: linear-gradient(180deg, #101726 0%, var(--bg-main) 100%);
+      padding: 48px 0 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border: 1px solid rgba(245, 185, 66, 0.45);
+      border-radius: 999px;
+      color: var(--accent-gold);
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+
+    h1 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); line-height: 1.2; margin-bottom: 12px; }
+    .subtitle { color: var(--text-muted); max-width: 820px; font-size: 1.05rem; margin-bottom: 24px; }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .metric-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .metric-val { font-size: 1.45rem; font-weight: 700; color: var(--accent-gold); }
+    .metric-lbl { font-size: 0.85rem; color: var(--text-muted); }
+
+    section { padding: 42px 0; border-bottom: 1px solid var(--border-subtle); }
+    h2 { font-size: 1.45rem; margin-bottom: 8px; color: var(--text-primary); }
+    .section-lead { color: var(--text-muted); margin-bottom: 22px; }
+
+    .audience-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .tab-btn {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .tab-btn.active {
+      border-color: var(--accent-gold);
+      background: rgba(245, 185, 66, 0.12);
+      color: var(--accent-gold);
+    }
+
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: var(--accent-blue); }
+    .card p { color: var(--text-muted); font-size: 0.94rem; margin-bottom: 14px; }
+
+    .embed-frame {
+      width: 100%;
+      height: 440px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      margin-top: 10px;
+    }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border: 1px solid var(--accent-blue);
+      color: var(--accent-blue);
+    }
+    .btn-gold {
+      border-color: var(--accent-gold);
+      background: var(--accent-gold);
+      color: #0b0f17;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .records-box {
+      background: var(--bg-card);
+      border-left: 4px solid var(--accent-gold);
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge">INDEPENDENT RESEARCH & OPEN KNOWLEDGE INFRASTRUCTURE</div>
+      <h1>Helix Ecosystem Gateway</h1>
+      <p class="subtitle">
+        A unified front door to original conceptual frameworks, governance and policy tools, domain AI assistants, and an open-access web ecosystem of roughly 550 deployments across GitHub Pages, Netlify, and open repositories.
+      </p>
+      <div class="metrics">
+        <div class="metric-box">
+          <div class="metric-val">276</div>
+          <div class="metric-lbl">Registered DOI Works</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">~550</div>
+          <div class="metric-lbl">Websites & Deployments</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">25</div>
+          <div class="metric-lbl">Registered Copyrights (24 IN + 1 Intl.)</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">3 + 8</div>
+          <div class="metric-lbl">Amazon Books & Digital Guides</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="stakeholders">
+      <h2>Tailored Entry Points for Partners & Institutions</h2>
+      <p class="section-lead">Select a stakeholder track to review relevant architecture and collaboration value.</p>
+      <div class="audience-tabs" role="tablist">
+        <button class="tab-btn active" onclick="showTrack('funders', this)">Funders & Grants</button>
+        <button class="tab-btn" onclick="showTrack('ngos', this)">NGOs & Civil Society</button>
+        <button class="tab-btn" onclick="showTrack('gov', this)">Government & Policy</button>
+        <button class="tab-btn" onclick="showTrack('media', this)">Media & Briefings</button>
+      </div>
+      <div id="track-panel" class="panel"></div>
+    </section>
+
+    <section id="concepts">
+      <h2>Core Original Concepts & Frameworks</h2>
+      <p class="section-lead">Selected conceptual models and operational tools developed across governance, AI ethics, and independent scholarship.</p>
+      <div class="grid-2">
+        <div class="card">
+          <div>
+            <h3>Dharma Nudges & Policy Ready Reckoners</h3>
+            <p>Culturally grounded behavioral intervention concepts, electoral misinformation ready reckoners, and structured governance reference manuals designed for rapid public and institutional use.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://helixoriginator.github.io/Master-Novelty-Index-Dharma-AI-Governance/" target="_blank" rel="noopener">Explore Master Novelty Index</a>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3>Civic Reflexivity Engines & Blind Justice Architecture</h3>
+            <p>Frameworks examining institutional feedback loops, structural ethics in civic artificial intelligence, and accountability architecture across public systems.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://helixoriginator.github.io/World-Largest-Independent-Digital-Encyclopedia-Helix-Library/" target="_blank" rel="noopener">Explore Helix Library</a>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3>Domain-Specific AI & Policy Auditing</h3>
+            <p>Applied AI workflows—including Opal AI for government scheme clarity and Policy Auditor tools—built to test policy drafts and assist non-technical practitioners.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://github.com/HelixOriginator" target="_blank" rel="noopener">View GitHub Profile</a>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3>Embargoed DOI Innovation Protocol</h3>
+            <p>A mechanism concept designed to protect early-stage grassroots and independent ideas prior to public disclosure while preserving timestamped priority claims.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="https://orcid.org/0009-0007-4971-8936" target="_blank" rel="noopener">Verify ORCID Record</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="live-portals">
+      <h2>Embedded Flagship GitHub Pages Portals</h2>
+      <p class="section-lead">Live previews of core GitHub Pages hubs within the ecosystem. Use the direct links if a browser blocks embedded frames.</p>
+
+      <div class="card" style="margin-bottom: 24px;">
+        <h3>1. Helix Library — Digital Encyclopedia Hub</h3>
+        <p>Central routing portal linking frameworks, domain repositories, and AI research interfaces.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="https://helixoriginator.github.io/World-Largest-Independent-Digital-Encyclopedia-Helix-Library/" target="_blank" rel="noopener">Open Full Page</a>
+        </div>
+        <iframe class="embed-frame" src="https://helixoriginator.github.io/World-Largest-Independent-Digital-Encyclopedia-Helix-Library/" title="Helix Library Portal" loading="lazy"></iframe>
+      </div>
+
+      <div class="card">
+        <h3>2. Master Novelty Index — Research Compendium</h3>
+        <p>Structured index cataloging research works across governance, AI, geopolitics, economics, law, and philosophy.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="https://helixoriginator.github.io/Master-Novelty-Index-Dharma-AI-Governance/" target="_blank" rel="noopener">Open Full Page</a>
+        </div>
+        <iframe class="embed-frame" src="https://helixoriginator.github.io/Master-Novelty-Index-Dharma-AI-Governance/" title="Master Novelty Index Portal" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="records-box">
+        <strong>Verified Record & Milestone Summary:</strong> Recognized as an <strong>India Book of Records</strong> holder (Application ID 18898; featured on India News on November 22, 2026) and an <strong>Asia Book of Records Grand Master</strong> (Record ID 19979, confirmed October 14, 2026) based on 158 single-author DOI research papers registered in 2025 alongside institutional acknowledgments. Additional world record submissions (RecordSetter, Unique World Records Limited, and The Book of World Records) are in adjudication, and Indian provisional patent application No. 202411090481 was filed on November 21, 2024.
+      </div>
+      <p>
+        <strong>Attribution:</strong> Created by <strong>Kallol Chakrabarti</strong>, Global Independent Researcher (Unaffiliated; Ronin Institute for Independent Scholarship; ScienceOpen peer reviewer).<br />
+        Identifiers & Profiles: ORCID <code>0009-0007-4971-8936</code> · SSRN Author ID <code>7407085</code> · Contact: <code>kallolchitralimagicpen@gmail.com</code>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const tracks = {
+      funders: {
+        title: "For Funders, Grantmakers & Open-Science Supporters",
+        body: "Low-cost static and dynamic web architecture (~550 deployments across GitHub Pages, Netlify, and open-access hubs) demonstrates high output per rupee/dollar without heavy institutional overhead. Ideal for supporting open-access tooling, civic AI prototypes, grassroots IP protection protocols, or fiscal-hosted pilot grants."
+      },
+      ngos: {
+        title: "For NGOs, Field Foundations & Civil Society",
+        body: "Ready-reckoner frameworks, public awareness concepts, and domain-focused AI assistants can be adapted into co-branded informational micro-sites or decision-aid checklists for communities, educators, and program teams."
+      },
+      gov: {
+        title: "For Government Agencies, Think Tanks & Policy Teams",
+        body: "Policy frameworks, governance models, and scheme-navigation AI tools (such as Opal AI) are structured to support rapid concept prototyping, public communication clarity, and policy-audit discussions."
+      },
+      media: {
+        title: "For Journalists, Producers & Documentary Researchers",
+        body: "Provides primary source links, ORCID-indexed publications, public broadcast milestones, and clear background on independent, non-institutional knowledge creation and grassroots digital experimentation."
+      }
+    };
+
+    function showTrack(key, btn) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const item = tracks[key];
+      document.getElementById("track-panel").innerHTML = `<h3>${item.title}</h3><p style="margin-top:8px;color:#cbd5e1;">${item.body}</p>`;
+    }
+
+    showTrack("funders", document.querySelector(".tab-btn"));
+  </script>
+</body>
+</html>
